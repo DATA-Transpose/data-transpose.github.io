@@ -1,9 +1,9 @@
-- date: 2026-12-02
+- date: '2026-12-02'
   title: "AGT presented at ALTA 2026"
   description: "Nam Kha Nguyen, Wei Emma Zhang, Xiang Dai, and Mong Yuan Sim presented work on improving vision-language alignment with generative targets at ALTA 2026."
   link: "https://alta2026.alta.asn.au/program/full"
 
-- date: 2026-11-01
+- date: '2026-11-01'
   display_date: "November 2026"
   title: "SHAPE receives Best Student Paper Runner-up Award at IEEE ICDM 2026"
   description: "The paper “SHAPE: Shift-Aware Preference Alignment for Probabilistic Time Series Forecasting” by Xiaoyang Li, Wei Emma Zhang, Guodong Long, Hua Wang, and Quan Z. Sheng received the award at IEEE ICDM 2026."
