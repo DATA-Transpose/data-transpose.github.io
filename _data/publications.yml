@@ -1,3 +1,18 @@
+- title: "AGT: Improving Vision-Language Alignment with Generative Target"
+  authors: "Nam Kha Nguyen, Wei Emma Zhang, Xiang Dai, Mong Yuan Sim"
+  venue: "ALTA"
+  year: 2026
+  links:
+    paper: "https://alta2026.alta.asn.au/assets/papers/archival/53_AGT_Improving_Vision_Langua.pdf"
+
+- title: "SHAPE: Shift-Aware Preference Alignment for Probabilistic Time Series Forecasting"
+  authors: "Xiaoyang Li, Wei Emma Zhang, Guodong Long, Hua Wang, Quan Z. Sheng"
+  venue: "IEEE ICDM"
+  year: 2026
+  summary: "Best Student Paper Runner-up Award at IEEE ICDM 2026."
+  links:
+    programme: "https://icdm2026.neu.edu.cn/DetailedSessions/list.htm"
+
 - title: "Rethinking Gating Mechanism in Sparse MoE: Handling Arbitrary Modality Inputs with Confidence-Guided Gate"
   authors: "Liangwei Nathan Zheng, Wei Emma Zhang, Mingyu Guo, Weitong Chen"
   venue: "ICML"

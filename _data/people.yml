@@ -179,7 +179,9 @@ phd_students:
     interests: "Faithful and factual document summarisation, biomedical lay summarisation, and large language models."
     location: "Adelaide University"
     links:
-      scholar: "https://scholar.google.com/citations?view_op=search_authors&mauthors=Mong+Yuan+Sim"
+      email: "mailto:mongyuan.sim@adelaide.edu.au"
+      scholar: "https://scholar.google.com/citations?user=G5WUKAsAAAAJ&hl=en"
+      linkedin: "https://www.linkedin.com/in/mongyuansim/"
 
 masters_students:
   - name: "Fengxu Yang"
